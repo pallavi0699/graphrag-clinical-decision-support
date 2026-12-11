@@ -1,0 +1,34 @@
+# Secrets
+.env
+.env.*
+!.env.example
+**/auth.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv*/
+venv/
+
+# Neo4j runtime / database files
+neo4j/
+
+# Data that is large, licensed or copyrighted (see README "Data")
+data/raw/
+data/processed/
+data/real_cases/
+nice_extraction/
+experiments/
+lib/
+*.pdf
+*.xml
+*.obo
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

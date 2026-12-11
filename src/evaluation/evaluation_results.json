@@ -1,0 +1,981 @@
+{
+  "total_cases": 55,
+  "top1_accuracy": 0.582,
+  "top3_accuracy": 0.745,
+  "mean_reciprocal_rank": 0.648,
+  "average_latency_sec": 58.193,
+  "details": [
+    {
+      "case_id": "CASE001",
+      "predictions": [
+        "bipolar type i disorder",
+        "bipolar type i disorder, currently in partial remission, most recent episode unspecified",
+        "bipolar type i disorder, current episode manic, without psychotic symptoms"
+      ],
+      "gold": "bipolar type i disorder",
+      "acceptable": [
+        "bipolar type i disorder",
+        "bipolar type i disorder, current episode manic, without psychotic symptoms",
+        "bipolar type i disorder, current episode manic, with psychotic symptoms"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 40.094
+    },
+    {
+      "case_id": "CASE002",
+      "predictions": [
+        "anorexia nervosa",
+        "cyclothymic disorder",
+        "single episode depressive disorder, unspecified severity"
+      ],
+      "gold": "single episode depressive disorder, unspecified severity",
+      "acceptable": [
+        "single episode depressive disorder, unspecified severity",
+        "current depressive episode with melancholia",
+        "depressive disorders"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.333,
+      "latency_sec": 41.554
+    },
+    {
+      "case_id": "CASE003",
+      "predictions": [
+        "schizophrenia",
+        "delusional disorder",
+        "separation anxiety disorder"
+      ],
+      "gold": "schizophrenia",
+      "acceptable": [
+        "schizophrenia",
+        "schizophrenia or other primary psychotic disorders",
+        "simple schizophrenia"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 33.076
+    },
+    {
+      "case_id": "CASE004",
+      "predictions": [
+        "autism spectrum disorder",
+        "reactive attachment disorder",
+        "disinhibited social engagement disorder"
+      ],
+      "gold": "autism spectrum disorder",
+      "acceptable": [
+        "autism spectrum disorder",
+        "autism spectrum disorder without disorder of intellectual development and with absence of functional language without loss of previously acquired skills",
+        "developmental language disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 28.77
+    },
+    {
+      "case_id": "CASE005",
+      "predictions": [
+        "panic disorder",
+        "agoraphobia",
+        "generalised anxiety disorder"
+      ],
+      "gold": "panic disorder",
+      "acceptable": [
+        "panic disorder",
+        "panic disorder with agoraphobia",
+        "anxiety or fear related disorders"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 58.863
+    },
+    {
+      "case_id": "CASE006",
+      "predictions": [
+        "stimulant induced obsessive compulsive or related disorder including amphetamines, methamphetamine or methcathinone",
+        "obsessive compulsive or related disorder induced by multiple specified psychoactive substances",
+        "obsessive compulsive or related disorder induced by other specified psychoactive substance"
+      ],
+      "gold": "obsessive compulsive disorder",
+      "acceptable": [
+        "obsessive compulsive disorder",
+        "obsessive compulsive or related disorders",
+        "ocd"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 40.823
+    },
+    {
+      "case_id": "CASE007",
+      "predictions": [
+        "attention deficit hyperactivity disorder",
+        "attention deficit hyperactivity disorder, predominantly inattentive presentation",
+        "attention deficit hyperactivity disorder, predominantly hyperactive impulsive presentation"
+      ],
+      "gold": "attention deficit hyperactivity disorder",
+      "acceptable": [
+        "attention deficit hyperactivity disorder",
+        "adhd",
+        "attention deficit hyperactivity disorder, combined presentation"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 38.959
+    },
+    {
+      "case_id": "CASE008",
+      "predictions": [
+        "post traumatic stress disorder",
+        "prolonged grief disorder",
+        "generalised anxiety disorder"
+      ],
+      "gold": "post traumatic stress disorder",
+      "acceptable": [
+        "post traumatic stress disorder",
+        "ptsd",
+        "disorders specifically associated with stress"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 62.219
+    },
+    {
+      "case_id": "CASE009",
+      "predictions": [
+        "generalised anxiety disorder",
+        "mixed depressive and anxiety disorder",
+        "prominent anxiety symptoms in mood episodes"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "generalized anxiety disorder",
+        "anxiety or fear related disorders",
+        "gad"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 42.55
+    },
+    {
+      "case_id": "CASE010",
+      "predictions": [
+        "alcohol dependence",
+        "acute seizures due to alcohol withdrawal",
+        "stimulant induced anxiety disorder including amphetamines, methamphetamine or methcathinone"
+      ],
+      "gold": "alcohol dependence",
+      "acceptable": [
+        "alcohol dependence",
+        "alcohol use disorder",
+        "disorders due to substance use"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 42.786
+    },
+    {
+      "case_id": "CASE011",
+      "predictions": [
+        "generalised anxiety disorder",
+        "current depressive episode persistent",
+        "recurrent depressive disorder, current episode mild, with prominent anxiety symptoms"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "major depressive disorder",
+        "mixed anxiety and depressive disorder",
+        "generalized anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 60.349
+    },
+    {
+      "case_id": "CASE012",
+      "predictions": [
+        "generalised anxiety disorder",
+        "bodily distress disorder",
+        "premenstrual dysphoric disorder"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "generalized anxiety disorder",
+        "gad",
+        "anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 41.543
+    },
+    {
+      "case_id": "CASE013",
+      "predictions": [
+        "schizophrenia",
+        "trichotemnomania",
+        "voyeuristic disorder"
+      ],
+      "gold": "schizophrenia",
+      "acceptable": [
+        "schizophrenia",
+        "primary psychotic disorder",
+        "psychotic disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 23.672
+    },
+    {
+      "case_id": "CASE014",
+      "predictions": [
+        "bipolar type i disorder, current episode hypomanic, with prominent anxiety symptoms",
+        "bipolar type i disorder, current episode hypomanic, with melancholia",
+        "bipolar type i disorder, current episode hypomanic, with prominent anxiety symptoms, current episode perinatal"
+      ],
+      "gold": "bipolar type i disorder",
+      "acceptable": [
+        "bipolar type i disorder",
+        "bipolar disorder",
+        "mania"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 49.54
+    },
+    {
+      "case_id": "CASE015",
+      "predictions": [
+        "autism spectrum disorder with disorder of intellectual development and with impaired functional language with loss of previously acquired skills",
+        "autism spectrum disorder",
+        "disinhibited social engagement disorder"
+      ],
+      "gold": "autism spectrum disorder",
+      "acceptable": [
+        "autism spectrum disorder",
+        "asd",
+        "neurodevelopmental disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 52.308
+    },
+    {
+      "case_id": "CASE016",
+      "predictions": [
+        "panic disorder",
+        "agoraphobia",
+        "sleep terrors"
+      ],
+      "gold": "panic disorder",
+      "acceptable": [
+        "panic disorder",
+        "panic disorder with agoraphobia",
+        "anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 49.241
+    },
+    {
+      "case_id": "CASE017",
+      "predictions": [
+        "obsessive compulsive disorder",
+        "synthetic cathinone induced obsessive compulsive or related syndrome",
+        "secondary obsessive compulsive or related syndrome"
+      ],
+      "gold": "obsessive compulsive disorder",
+      "acceptable": [
+        "obsessive compulsive disorder",
+        "ocd",
+        "obsessive compulsive or related disorders"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 31.707
+    },
+    {
+      "case_id": "CASE018",
+      "predictions": [
+        "post traumatic stress disorder",
+        "complex post traumatic stress disorder",
+        "dissociative amnesia"
+      ],
+      "gold": "post traumatic stress disorder",
+      "acceptable": [
+        "post traumatic stress disorder",
+        "ptsd",
+        "stress related disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 25.654
+    },
+    {
+      "case_id": "CASE019",
+      "predictions": [
+        "attention deficit hyperactivity disorder",
+        "generalised anxiety disorder",
+        "attention deficit hyperactivity disorder, predominantly hyperactive impulsive presentation"
+      ],
+      "gold": "attention deficit hyperactivity disorder",
+      "acceptable": [
+        "attention deficit hyperactivity disorder",
+        "adhd",
+        "neurodevelopmental disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 25.77
+    },
+    {
+      "case_id": "CASE020",
+      "predictions": [
+        "acute seizures due to alcohol withdrawal",
+        "alcohol dependence",
+        "dementia due to use of alcohol"
+      ],
+      "gold": "alcohol dependence",
+      "acceptable": [
+        "alcohol dependence",
+        "alcohol use disorder",
+        "substance use disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.5,
+      "latency_sec": 68.034
+    },
+    {
+      "case_id": "CASE021",
+      "predictions": [
+        "dysthymic disorder",
+        "current depressive episode persistent",
+        "recurrent depressive disorder"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "major depressive disorder",
+        "depressive disorder",
+        "single episode depressive disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.333,
+      "latency_sec": 59.507
+    },
+    {
+      "case_id": "CASE022",
+      "predictions": [
+        "schizophrenia",
+        "negative symptoms in primary psychotic disorders",
+        "schizoid personality disorder"
+      ],
+      "gold": "schizophrenia",
+      "acceptable": [
+        "schizophrenia",
+        "psychotic disorder",
+        "primary psychotic disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 51.364
+    },
+    {
+      "case_id": "CASE023",
+      "predictions": [
+        "bipolar type ii disorder, current episode hypomanic, with rapid cycling",
+        "bipolar type ii disorder, current episode hypomanic, with melancholia",
+        "bipolar type ii disorder, current episode hypomanic, with prominent anxiety symptom, melancholia, and rapid cycling"
+      ],
+      "gold": "bipolar type i disorder",
+      "acceptable": [
+        "bipolar type i disorder",
+        "bipolar disorder",
+        "mood disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 53.926
+    },
+    {
+      "case_id": "CASE024",
+      "predictions": [
+        "attention deficit hyperactivity disorder",
+        "disorder of intellectual development, severe",
+        "attention deficit hyperactivity disorder, predominantly inattentive presentation"
+      ],
+      "gold": "attention deficit hyperactivity disorder",
+      "acceptable": [
+        "attention deficit hyperactivity disorder",
+        "adhd",
+        "learning disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 39.381
+    },
+    {
+      "case_id": "CASE025",
+      "predictions": [
+        "generalised anxiety disorder",
+        "panic disorder",
+        "bodily distress disorder"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "generalized anxiety disorder",
+        "gad",
+        "anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 59.78
+    },
+    {
+      "case_id": "CASE026",
+      "predictions": [
+        "social anxiety disorder",
+        "disinhibited social engagement disorder",
+        "agoraphobia"
+      ],
+      "gold": "social anxiety disorder",
+      "acceptable": [
+        "social anxiety disorder",
+        "phobic anxiety disorder",
+        "anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 42.485
+    },
+    {
+      "case_id": "CASE027",
+      "predictions": [
+        "obsessive compulsive disorder",
+        "obsessive compulsive disorder with poor to absent insight",
+        "obsessive compulsive disorder with fair to good insight"
+      ],
+      "gold": "obsessive compulsive disorder",
+      "acceptable": [
+        "obsessive compulsive disorder",
+        "ocd",
+        "anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 33.945
+    },
+    {
+      "case_id": "CASE028",
+      "predictions": [
+        "specific phobia",
+        "hypochondriasis",
+        "generalised anxiety disorder"
+      ],
+      "gold": "specific phobia",
+      "acceptable": [
+        "specific phobia",
+        "phobic anxiety disorder",
+        "anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 34.891
+    },
+    {
+      "case_id": "CASE029",
+      "predictions": [
+        "schizophrenia",
+        "alcohol induced psychotic disorder with hallucinations",
+        "stimulant induced psychotic disorder including amphetamines, methamphetamine or methcathinone with hallucinations"
+      ],
+      "gold": "substance induced psychotic disorder",
+      "acceptable": [
+        "substance induced psychotic disorder",
+        "psychotic disorder",
+        "substance use disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.5,
+      "latency_sec": 56.99
+    },
+    {
+      "case_id": "CASE030",
+      "predictions": [
+        "recurrent depressive disorder, current episode, unspecified severity",
+        "current depressive episode with melancholia",
+        "recurrent depressive disorder"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "major depressive disorder",
+        "depressive disorder",
+        "mood disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 52.308
+    },
+    {
+      "case_id": "RC001",
+      "predictions": [
+        "generalised anxiety disorder",
+        "mdma or related drug intoxication, including mda",
+        "nicotine withdrawal"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "major depressive disorder",
+        "panic disorder",
+        "adjustment disorder with anxiety"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 108.551
+    },
+    {
+      "case_id": "RC002",
+      "predictions": [
+        "generalised anxiety disorder",
+        "recurrent depressive disorder, current episode, unspecified severity",
+        "current depressive episode with melancholia"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "persistent depressive disorder",
+        "adjustment disorder with depressed mood",
+        "generalized anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 78.442
+    },
+    {
+      "case_id": "RC003",
+      "predictions": [
+        "generalised anxiety disorder",
+        "adjustment disorder",
+        "dementia due to carbon monoxide poisoning"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "persistent depressive disorder",
+        "generalized anxiety disorder",
+        "prolonged grief disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 103.822
+    },
+    {
+      "case_id": "RC004",
+      "predictions": [
+        "panic disorder",
+        "anankastic personality disorder",
+        "kleine levin syndrome"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "persistent depressive disorder",
+        "adjustment disorder with mixed anxiety and depressed mood",
+        "generalized anxiety disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 70.246
+    },
+    {
+      "case_id": "RC005",
+      "predictions": [
+        "mdma or related drug withdrawal, including mda",
+        "bipolar type ii disorder, current episode depressive, unspecified severity",
+        "recurrent depressive disorder"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "persistent depressive disorder",
+        "prolonged grief disorder",
+        "adjustment disorder with depressed mood"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.333,
+      "latency_sec": 73.279
+    },
+    {
+      "case_id": "RC006",
+      "predictions": [
+        "bipolar type i disorder, current episode depressive, unspecified severity",
+        "panic disorder",
+        "recurrent depressive disorder, current episode, unspecified severity"
+      ],
+      "gold": "social anxiety disorder",
+      "acceptable": [
+        "major depressive disorder",
+        "substance use disorder",
+        "avoidant personality disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 91.125
+    },
+    {
+      "case_id": "RC007",
+      "predictions": [
+        "recurrent depressive disorder, current episode, unspecified severity",
+        "bipolar type i disorder",
+        "emotionally unstable personality disorder, borderline type"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "generalized anxiety disorder",
+        "separation anxiety disorder",
+        "persistent depressive disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 101.944
+    },
+    {
+      "case_id": "RC008",
+      "predictions": [
+        "prolonged grief disorder",
+        "bipolar type ii disorder, current episode depressive, unspecified severity",
+        "recurrent depressive disorder, current episode mild, with melancholia, current episode perinatal"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "prolonged grief disorder",
+        "persistent depressive disorder",
+        "adjustment disorder with depressed mood"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 105.451
+    },
+    {
+      "case_id": "RC009",
+      "predictions": [
+        "recurrent depressive disorder, current episode, unspecified severity",
+        "recurrent depressive disorder",
+        "bipolar type ii disorder"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "persistent depressive disorder",
+        "generalized anxiety disorder",
+        "adjustment disorder with depressed mood"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.5,
+      "latency_sec": 126.609
+    },
+    {
+      "case_id": "RC010",
+      "predictions": [
+        "schizophrenia",
+        "schizophrenia or other primary psychotic disorders",
+        "psychomotor symptoms in primary psychotic disorders"
+      ],
+      "gold": "schizophrenia",
+      "acceptable": [
+        "schizoaffective disorder",
+        "delusional disorder",
+        "brief psychotic disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 69.644
+    },
+    {
+      "case_id": "RC011",
+      "predictions": [
+        "post traumatic stress disorder",
+        "generalised anxiety disorder",
+        "complex post traumatic stress disorder"
+      ],
+      "gold": "acute stress disorder",
+      "acceptable": [
+        "post traumatic stress disorder",
+        "adjustment disorder",
+        "other specified trauma and stressor related disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 69.609
+    },
+    {
+      "case_id": "RC012",
+      "predictions": [
+        "schizophrenia",
+        "acute and transient psychotic disorder",
+        "volatile inhalant induced psychotic disorder"
+      ],
+      "gold": "schizophrenia",
+      "acceptable": [
+        "schizoaffective disorder",
+        "delusional disorder",
+        "bipolar i disorder with psychotic features"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 62.104
+    },
+    {
+      "case_id": "RC013",
+      "predictions": [
+        "generalised anxiety disorder",
+        "nicotine withdrawal",
+        "mixed depressive and anxiety disorder"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "persistent depressive disorder",
+        "adjustment disorder with anxiety",
+        "mixed anxiety and depressive disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.333,
+      "latency_sec": 52.599
+    },
+    {
+      "case_id": "RC014",
+      "predictions": [
+        "emotionally unstable personality disorder, borderline type",
+        "borderline pattern",
+        "borderline personality disorder"
+      ],
+      "gold": "complex post traumatic stress disorder",
+      "acceptable": [
+        "post traumatic stress disorder",
+        "borderline personality disorder",
+        "major depressive disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.333,
+      "latency_sec": 72.878
+    },
+    {
+      "case_id": "RC015",
+      "predictions": [
+        "separation anxiety disorder",
+        "post traumatic stress disorder",
+        "recurrent depressive disorder"
+      ],
+      "gold": "post traumatic stress disorder",
+      "acceptable": [
+        "post traumatic stress disorder",
+        "complex post traumatic stress disorder",
+        "major depressive disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": true,
+      "reciprocal_rank": 0.5,
+      "latency_sec": 40.089
+    },
+    {
+      "case_id": "RC016",
+      "predictions": [
+        "generalised anxiety disorder",
+        "cocaine intoxication",
+        "synthetic cathinone intoxication"
+      ],
+      "gold": "generalized anxiety disorder (gad)",
+      "acceptable": [
+        "generalized anxiety disorder (gad); conversion disorder (functional neurological symptom disorder); other specified schizophrenia spectrum and other psychotic disorder (pseudohallucinations brief psychotic disorder)"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 67.285
+    },
+    {
+      "case_id": "RC017",
+      "predictions": [
+        "chronic phonic tic disorder",
+        "attention deficit hyperactivity disorder, predominantly hyperactive impulsive presentation",
+        "attention deficit hyperactivity disorder, combined presentation"
+      ],
+      "gold": "tourette syndrome",
+      "acceptable": [
+        "tourette syndrome; persistent (chronic) motor or vocal tic disorder; attention deficit hyperactivity disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 53.742
+    },
+    {
+      "case_id": "RC018",
+      "predictions": [
+        "schizophrenia",
+        "kleine levin syndrome",
+        "stimulant induced psychotic disorder including amphetamines, methamphetamine or methcathinone with hallucinations"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "generalized anxiety disorder; psychotic disorder, unspecified; depressive disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 77.448
+    },
+    {
+      "case_id": "RC019",
+      "predictions": [
+        "obsessive compulsive disorder",
+        "synthetic cathinone induced obsessive compulsive or related syndrome",
+        "secondary obsessive compulsive or related syndrome"
+      ],
+      "gold": "obsessive compulsive disorder",
+      "acceptable": [
+        "obsessive compulsive disorder; generalized anxiety disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 68.689
+    },
+    {
+      "case_id": "RC020",
+      "predictions": [
+        "current depressive episode persistent",
+        "current depressive episode with melancholia",
+        "generalised anxiety disorder"
+      ],
+      "gold": "major depressive disorder",
+      "acceptable": [
+        "major depressive disorder; social anxiety disorder; specific phobia (claustrophobia); post traumatic stress disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 73.063
+    },
+    {
+      "case_id": "RC021",
+      "predictions": [
+        "volatile inhalant induced anxiety disorder",
+        "generalised anxiety disorder",
+        "caffeine induced anxiety disorder"
+      ],
+      "gold": "panic disorder",
+      "acceptable": [
+        "panic disorder; social anxiety disorder; generalized anxiety disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 57.099
+    },
+    {
+      "case_id": "RC022",
+      "predictions": [
+        "schizophrenia",
+        "schizophrenia or other primary psychotic disorders",
+        "volatile inhalant induced psychotic disorder"
+      ],
+      "gold": "paranoid schizophrenia; obsessive compulsive disorder",
+      "acceptable": [
+        "paranoid schizophrenia; obsessive compulsive disorder; schizo obsessive disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 66.65
+    },
+    {
+      "case_id": "RC023",
+      "predictions": [
+        "recurrent depressive disorder, current episode, unspecified severity",
+        "recurrent depressive disorder",
+        "generalised anxiety disorder"
+      ],
+      "gold": "major depressive disorder, recurrent",
+      "acceptable": [
+        "major depressive disorder, recurrent; persistent depressive disorder (dysthymia); generalized anxiety disorder"
+      ],
+      "top1_correct": false,
+      "top3_correct": false,
+      "reciprocal_rank": 0,
+      "latency_sec": 57.146
+    },
+    {
+      "case_id": "RC024",
+      "predictions": [
+        "obsessive compulsive disorder",
+        "synthetic cathinone induced obsessive compulsive or related syndrome",
+        "voyeuristic disorder"
+      ],
+      "gold": "obsessive compulsive disorder (subclinical presentation)",
+      "acceptable": [
+        "obsessive compulsive disorder; other specified obsessive compulsive disorder; obsessive compulsive and related disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 50.858
+    },
+    {
+      "case_id": "RC025",
+      "predictions": [
+        "generalised anxiety disorder",
+        "obsessive compulsive or related disorder induced by multiple specified psychoactive substances",
+        "obsessive compulsive or related disorder induced by other specified psychoactive substance"
+      ],
+      "gold": "generalized anxiety disorder",
+      "acceptable": [
+        "generalized anxiety disorder",
+        "anxiety disorder, unspecified",
+        "mixed anxiety and depressive disorder"
+      ],
+      "top1_correct": true,
+      "top3_correct": true,
+      "reciprocal_rank": 1.0,
+      "latency_sec": 60.165
+    }
+  ]
+}

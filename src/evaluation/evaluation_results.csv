@@ -1,0 +1,56 @@
+case_id,gold,predictions,top1_correct,top3_correct,reciprocal_rank,latency_sec
+CASE001,bipolar type i disorder,"bipolar type i disorder | bipolar type i disorder, currently in partial remission, most recent episode unspecified | bipolar type i disorder, current episode manic, without psychotic symptoms",True,True,1.0,40.094
+CASE002,"single episode depressive disorder, unspecified severity","anorexia nervosa | cyclothymic disorder | single episode depressive disorder, unspecified severity",False,True,0.333,41.554
+CASE003,schizophrenia,schizophrenia | delusional disorder | separation anxiety disorder,True,True,1.0,33.076
+CASE004,autism spectrum disorder,autism spectrum disorder | reactive attachment disorder | disinhibited social engagement disorder,True,True,1.0,28.77
+CASE005,panic disorder,panic disorder | agoraphobia | generalised anxiety disorder,True,True,1.0,58.863
+CASE006,obsessive compulsive disorder,"stimulant induced obsessive compulsive or related disorder including amphetamines, methamphetamine or methcathinone | obsessive compulsive or related disorder induced by multiple specified psychoactive substances | obsessive compulsive or related disorder induced by other specified psychoactive substance",False,False,0,40.823
+CASE007,attention deficit hyperactivity disorder,"attention deficit hyperactivity disorder | attention deficit hyperactivity disorder, predominantly inattentive presentation | attention deficit hyperactivity disorder, predominantly hyperactive impulsive presentation",True,True,1.0,38.959
+CASE008,post traumatic stress disorder,post traumatic stress disorder | prolonged grief disorder | generalised anxiety disorder,True,True,1.0,62.219
+CASE009,generalized anxiety disorder,generalised anxiety disorder | mixed depressive and anxiety disorder | prominent anxiety symptoms in mood episodes,True,True,1.0,42.55
+CASE010,alcohol dependence,"alcohol dependence | acute seizures due to alcohol withdrawal | stimulant induced anxiety disorder including amphetamines, methamphetamine or methcathinone",True,True,1.0,42.786
+CASE011,major depressive disorder,"generalised anxiety disorder | current depressive episode persistent | recurrent depressive disorder, current episode mild, with prominent anxiety symptoms",True,True,1.0,60.349
+CASE012,generalized anxiety disorder,generalised anxiety disorder | bodily distress disorder | premenstrual dysphoric disorder,True,True,1.0,41.543
+CASE013,schizophrenia,schizophrenia | trichotemnomania | voyeuristic disorder,True,True,1.0,23.672
+CASE014,bipolar type i disorder,"bipolar type i disorder, current episode hypomanic, with prominent anxiety symptoms | bipolar type i disorder, current episode hypomanic, with melancholia | bipolar type i disorder, current episode hypomanic, with prominent anxiety symptoms, current episode perinatal",True,True,1.0,49.54
+CASE015,autism spectrum disorder,autism spectrum disorder with disorder of intellectual development and with impaired functional language with loss of previously acquired skills | autism spectrum disorder | disinhibited social engagement disorder,True,True,1.0,52.308
+CASE016,panic disorder,panic disorder | agoraphobia | sleep terrors,True,True,1.0,49.241
+CASE017,obsessive compulsive disorder,obsessive compulsive disorder | synthetic cathinone induced obsessive compulsive or related syndrome | secondary obsessive compulsive or related syndrome,True,True,1.0,31.707
+CASE018,post traumatic stress disorder,post traumatic stress disorder | complex post traumatic stress disorder | dissociative amnesia,True,True,1.0,25.654
+CASE019,attention deficit hyperactivity disorder,"attention deficit hyperactivity disorder | generalised anxiety disorder | attention deficit hyperactivity disorder, predominantly hyperactive impulsive presentation",True,True,1.0,25.77
+CASE020,alcohol dependence,acute seizures due to alcohol withdrawal | alcohol dependence | dementia due to use of alcohol,False,True,0.5,68.034
+CASE021,major depressive disorder,dysthymic disorder | current depressive episode persistent | recurrent depressive disorder,False,True,0.333,59.507
+CASE022,schizophrenia,schizophrenia | negative symptoms in primary psychotic disorders | schizoid personality disorder,True,True,1.0,51.364
+CASE023,bipolar type i disorder,"bipolar type ii disorder, current episode hypomanic, with rapid cycling | bipolar type ii disorder, current episode hypomanic, with melancholia | bipolar type ii disorder, current episode hypomanic, with prominent anxiety symptom, melancholia, and rapid cycling",False,False,0,53.926
+CASE024,attention deficit hyperactivity disorder,"attention deficit hyperactivity disorder | disorder of intellectual development, severe | attention deficit hyperactivity disorder, predominantly inattentive presentation",True,True,1.0,39.381
+CASE025,generalized anxiety disorder,generalised anxiety disorder | panic disorder | bodily distress disorder,True,True,1.0,59.78
+CASE026,social anxiety disorder,social anxiety disorder | disinhibited social engagement disorder | agoraphobia,True,True,1.0,42.485
+CASE027,obsessive compulsive disorder,obsessive compulsive disorder | obsessive compulsive disorder with poor to absent insight | obsessive compulsive disorder with fair to good insight,True,True,1.0,33.945
+CASE028,specific phobia,specific phobia | hypochondriasis | generalised anxiety disorder,True,True,1.0,34.891
+CASE029,substance induced psychotic disorder,"schizophrenia | alcohol induced psychotic disorder with hallucinations | stimulant induced psychotic disorder including amphetamines, methamphetamine or methcathinone with hallucinations",False,True,0.5,56.99
+CASE030,major depressive disorder,"recurrent depressive disorder, current episode, unspecified severity | current depressive episode with melancholia | recurrent depressive disorder",True,True,1.0,52.308
+RC001,generalized anxiety disorder,"generalised anxiety disorder | mdma or related drug intoxication, including mda | nicotine withdrawal",False,False,0,108.551
+RC002,major depressive disorder,"generalised anxiety disorder | recurrent depressive disorder, current episode, unspecified severity | current depressive episode with melancholia",True,True,1.0,78.442
+RC003,major depressive disorder,generalised anxiety disorder | adjustment disorder | dementia due to carbon monoxide poisoning,True,True,1.0,103.822
+RC004,major depressive disorder,panic disorder | anankastic personality disorder | kleine levin syndrome,False,False,0,70.246
+RC005,major depressive disorder,"mdma or related drug withdrawal, including mda | bipolar type ii disorder, current episode depressive, unspecified severity | recurrent depressive disorder",False,True,0.333,73.279
+RC006,social anxiety disorder,"bipolar type i disorder, current episode depressive, unspecified severity | panic disorder | recurrent depressive disorder, current episode, unspecified severity",False,False,0,91.125
+RC007,major depressive disorder,"recurrent depressive disorder, current episode, unspecified severity | bipolar type i disorder | emotionally unstable personality disorder, borderline type",False,False,0,101.944
+RC008,major depressive disorder,"prolonged grief disorder | bipolar type ii disorder, current episode depressive, unspecified severity | recurrent depressive disorder, current episode mild, with melancholia, current episode perinatal",True,True,1.0,105.451
+RC009,major depressive disorder,"recurrent depressive disorder, current episode, unspecified severity | recurrent depressive disorder | bipolar type ii disorder",False,True,0.5,126.609
+RC010,schizophrenia,schizophrenia | schizophrenia or other primary psychotic disorders | psychomotor symptoms in primary psychotic disorders,False,False,0,69.644
+RC011,acute stress disorder,post traumatic stress disorder | generalised anxiety disorder | complex post traumatic stress disorder,True,True,1.0,69.609
+RC012,schizophrenia,schizophrenia | acute and transient psychotic disorder | volatile inhalant induced psychotic disorder,False,False,0,62.104
+RC013,generalized anxiety disorder,generalised anxiety disorder | nicotine withdrawal | mixed depressive and anxiety disorder,False,True,0.333,52.599
+RC014,complex post traumatic stress disorder,"emotionally unstable personality disorder, borderline type | borderline pattern | borderline personality disorder",False,True,0.333,72.878
+RC015,post traumatic stress disorder,separation anxiety disorder | post traumatic stress disorder | recurrent depressive disorder,False,True,0.5,40.089
+RC016,generalized anxiety disorder (gad),generalised anxiety disorder | cocaine intoxication | synthetic cathinone intoxication,False,False,0,67.285
+RC017,tourette syndrome,"chronic phonic tic disorder | attention deficit hyperactivity disorder, predominantly hyperactive impulsive presentation | attention deficit hyperactivity disorder, combined presentation",False,False,0,53.742
+RC018,generalized anxiety disorder,"schizophrenia | kleine levin syndrome | stimulant induced psychotic disorder including amphetamines, methamphetamine or methcathinone with hallucinations",False,False,0,77.448
+RC019,obsessive compulsive disorder,obsessive compulsive disorder | synthetic cathinone induced obsessive compulsive or related syndrome | secondary obsessive compulsive or related syndrome,True,True,1.0,68.689
+RC020,major depressive disorder,current depressive episode persistent | current depressive episode with melancholia | generalised anxiety disorder,False,False,0,73.063
+RC021,panic disorder,volatile inhalant induced anxiety disorder | generalised anxiety disorder | caffeine induced anxiety disorder,False,False,0,57.099
+RC022,paranoid schizophrenia; obsessive compulsive disorder,schizophrenia | schizophrenia or other primary psychotic disorders | volatile inhalant induced psychotic disorder,True,True,1.0,66.65
+RC023,"major depressive disorder, recurrent","recurrent depressive disorder, current episode, unspecified severity | recurrent depressive disorder | generalised anxiety disorder",False,False,0,57.146
+RC024,obsessive compulsive disorder (subclinical presentation),obsessive compulsive disorder | synthetic cathinone induced obsessive compulsive or related syndrome | voyeuristic disorder,True,True,1.0,50.858
+RC025,generalized anxiety disorder,generalised anxiety disorder | obsessive compulsive or related disorder induced by multiple specified psychoactive substances | obsessive compulsive or related disorder induced by other specified psychoactive substance,True,True,1.0,60.165
