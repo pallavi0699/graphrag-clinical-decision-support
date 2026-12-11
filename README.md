@@ -116,10 +116,10 @@ Per-case results are in [`src/evaluation/evaluation_results.csv`](src/evaluation
 
 This work was **accepted after double-blind peer review** and presented at the **EHB 2026 Hybrid Conference** (E-Health and Bioengineering), Iași, Romania, 14–15 November 2026.
 
-> P. Magar and U. Ole, "Development of a Knowledge-Graph-Enhanced RAG Framework for Clinical Decision Support in Psychology," *EHB 2026*, Iași, Romania, 2026. Proceedings forthcoming (Springer Nature).
+> U. Oleh and P. Magar, "Development of a Knowledge-Graph-Enhanced RAG Framework for Clinical Decision Support in Psychology," *EHB 2026*, Iași, Romania, 2026. Proceedings forthcoming (Springer Nature).
 
 <!-- Once published, replace the line above with the full citation and DOI link, e.g.
-> P. Magar and U. Ole, "...," in *Proceedings of EHB 2026*, Springer Nature, 2027. https://doi.org/10.xxxx/xxxxx
+> U. Oleh and P. Magar, "...," in *Proceedings of EHB 2026*, Springer Nature, 2027. https://doi.org/10.xxxx/xxxxx
 -->
 
 Conference website: [ehbconference.ro](https://www.ehbconference.ro)
