@@ -2,7 +2,7 @@
 
 A clinical decision support prototype that reads a free-text patient case and suggests the most likely **ICD-11 mental, behavioural and neurodevelopmental disorders** (Chapter 06), with evidence, medications, NICE treatment guidance and a follow-up chat. It combines a **Neo4j knowledge graph** built from five medical sources with **semantic retrieval** and a **locally hosted LLM**, so it runs entirely on a laptop with no patient text leaving the machine.
 
-Master's thesis project, *Development of a Knowledge Graph-Enhanced RAG Framework for Clinical Decision Support in Psychology* (University of Siegen).
+Master's thesis project, *Development of a Knowledge Graph-Enhanced RAG Framework for Clinical Decision Support in Psychology* (University of Siegen), **accepted and presented at EHB 2026** ([see Publication](#-publication)).
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-Knowledge%20Graph-4581C3?logo=neo4j&logoColor=white)
@@ -111,6 +111,18 @@ Evaluated on **55 gold-labelled cases**: 30 synthetic vignettes and 25 real-worl
 | Average latency | ~58 s per case (MacBook Air, local LLM) |
 
 Per-case results are in [`src/evaluation/evaluation_results.csv`](src/evaluation/evaluation_results.csv). The real cases were produced by [`src/real_case_pipeline`](src/real_case_pipeline), which extracts the case section from published case-study PDFs and uses a local LLM to turn it into a concise clinical narrative.
+
+## 📄 Publication
+
+This work was **accepted after double-blind peer review** and presented at the **EHB 2026 Hybrid Conference** (E-Health and Bioengineering), Iași, Romania, 14–15 November 2026.
+
+> P. Magar and U. Ole, "Development of a Knowledge-Graph-Enhanced RAG Framework for Clinical Decision Support in Psychology," *EHB 2026*, Iași, Romania, 2026. Proceedings forthcoming (Springer Nature).
+
+<!-- Once published, replace the line above with the full citation and DOI link, e.g.
+> P. Magar and U. Ole, "...," in *Proceedings of EHB 2026*, Springer Nature, 2027. https://doi.org/10.xxxx/xxxxx
+-->
+
+Conference website: [ehbconference.ro](https://www.ehbconference.ro)
 
 ## 🗂️ Project structure
 
